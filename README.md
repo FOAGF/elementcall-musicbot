@@ -131,13 +131,13 @@ The bundled plugin turns the bot into a full Netease music player. It connects t
 4. The bot will always reset its credential if it didn't have one or the one it was using has been changed. Please keep that in mind.
 
 ## TODOs
-[] Make the bot to accept element room invite either automatically or by admin
++ [ ] Make the bot to accept element room invite either automatically or by admin
 
-[] Create a docker for this whole project to support easier usage.
++ [ ] Create a docker for this whole project to support easier usage.
 
-[] Create plugin to support other music source (if possible)
++ [ ] Create plugin to support other music source (if possible)
 
-[] Create releases when upgrade
++ [ ] Create releases when upgrade
 
 ## Contribute to this project
 
