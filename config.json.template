@@ -1,0 +1,22 @@
+{
+  "server": {
+    "livekit_url": "",
+    "base_url": "",
+    "rtc_url": "",
+    "server_name": ""
+  },
+  "bot": {
+    "bot_id": "",
+    "pwd": "",
+    "default_watch_room": [],
+    "default_admin_user": [],
+    "database": ""
+  },
+  "plugins": {
+    "ECMBotNeteaseCommandPlugin": {
+      "enable": false,
+      "DEFAULT_REAL_IP": "36.110.15.25",
+      "API_URL": "http://localhost:3000"
+    }
+  }
+}

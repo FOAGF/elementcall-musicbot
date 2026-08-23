@@ -1,0 +1,11 @@
+{
+  "basic": {
+    "livekit_url": "example.rtc.com/sfu/get",
+    "base_url": "example.com",
+    "rtc_url": "example.rtc.com",
+    "server_name": "example.com",
+    "bot_id": "test_bot@exanple.com",
+    "device_id": "ABCDEFGHIJ",
+    "access_token": "syt_ABCDEFGHIJKLMNOPQRSTUVWXYZ1234567890"
+  }
+}

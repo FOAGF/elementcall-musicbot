@@ -1,0 +1,13 @@
+# python-olm used in matrix is causing problem 
+#since it needs to be compiled over python version 3.12+
+mautrix[encryption]>=0.21
+livekit>=1.0.8
+aiosqlite>=0.21
+asyncpg>=0.30
+aiohttp>=3.12
+numpy>=2.0
+peewee>=3.18
+pydub>=0.25
+requests>=2.32
+yarl>=1.20
+audioop-lts; python_version > "3.12"
